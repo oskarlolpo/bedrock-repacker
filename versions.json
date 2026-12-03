@@ -1976,6 +1976,13 @@
     }
   },
   "preview": {
+    "1.27.0.20": {
+      "urls": [
+        "https://github.com/oskarlolpo/bedrock-repacker/releases/download/v1.27.0.20/bedrock_app.7z.001"
+      ],
+      "is_gdk": true,
+      "published_at": "2026-12-03T22:52:29Z"
+    },
     "1.26.70.26": {
       "urls": [
         "https://github.com/oskarlolpo/bedrock-repacker/releases/download/v1.26.70.26/bedrock_app.7z.001"
