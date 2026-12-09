@@ -16,10 +16,10 @@
     },
     "1.26.70": {
       "urls": [
-        "https://github.com/oskarlolpo/bedrock-repacker/releases/download/untagged-809d79919a4c009f503e/1.26.70.msixvc.7z.002"
+        "https://github.com/oskarlolpo/bedrock-repacker/releases/download/v1.26.70/bedrock_app.7z.001"
       ],
       "is_gdk": true,
-      "published_at": "2026-12-09T08:37:17Z"
+      "published_at": "2026-12-09T08:38:32Z"
     },
     "1.26.65.1": {
       "urls": [
