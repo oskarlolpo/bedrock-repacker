@@ -14,6 +14,13 @@
       "is_gdk": true,
       "published_at": "2026-12-16T10:38:50Z"
     },
+    "1.26.71": {
+      "urls": [
+        "https://github.com/oskarlolpo/bedrock-repacker/releases/download/v1.26.71/bedrock_app.7z.001"
+      ],
+      "is_gdk": true,
+      "published_at": "2026-12-16T10:40:24Z"
+    },
     "1.26.70.3": {
       "urls": [
         "https://github.com/oskarlolpo/bedrock-repacker/releases/download/v1.26.70.3/bedrock_app.7z.001"
